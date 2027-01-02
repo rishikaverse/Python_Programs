@@ -35,3 +35,4 @@ str6 = "World Health Organisation"
 print(str6.istitle())
 print((str4.swapcase))
 print(str4.title())
+
